@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Ozz35tr 👋
 
-<!--
-**ozz35tr/ozz35tr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Builder & Developer · 🍽️ Creator of Gurmelog
 
-Here are some ideas to get you started:
+Shipping practical tools, web/mobile apps, and everyday workflows. Clean code, real users, zero fluff.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Live products
+These are shipped and running right now, not demos.
+
+- 🍽️ **Gurmelog** · food & restaurant logging app to track spots, tastings, and personal notes
+- ⚡ **Ozz35tr Labs** · experimental utilities, UI prototypes, and automation scripts
+
+### Currently building
+- 🧭 **Gurmelog+ / Discovery** · smarter lists, neighborhood recommendations, and shareable food logs in progress
