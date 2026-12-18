@@ -2,8 +2,8 @@
 
 🛠️ Builder & Developer · 
 
-🍽️ Creator of Gurmelog (https://gurmelog.vercel.app/)
-🍽️ Creator of Tariffci https://tarifci-ashy.vercel.app/
+🍽️ Creator of Gurmelog https://gurmelog.vercel.app (PWA)
+🍽️ Creator of Tariffci https://tarifci-ashy.vercel.app (PWA)
 
 Shipping practical tools, web/mobile apps, and everyday workflows. Clean code, real users, zero fluff.
 
