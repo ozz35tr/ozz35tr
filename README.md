@@ -14,3 +14,8 @@ These are shipped and running right now, not demos.
 
 ### Currently building
 - 🧭 **Gurmelog+ / Discovery** · smarter lists, neighborhood recommendations, and shareable food logs in progress
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square)
+![Gurmelog](https://img.shields.io/badge/Gurmelog-App-D89A6A?style=flat-square)
