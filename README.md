@@ -1,6 +1,6 @@
 ### Hi, I'm Ozz35tr 👋
 
-🛠️ Builder & Developer · 🍽️ Creator of Gurmelog
+🛠️ Builder & Developer · 🍽️ Creator of Gurmelog (https://gurmelog.vercel.app/)
 
 Shipping practical tools, web/mobile apps, and everyday workflows. Clean code, real users, zero fluff.
 
